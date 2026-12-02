@@ -1,0 +1,5 @@
+# rahasia — jangan upload
+data/
+.env
+node_modules/
+*.log

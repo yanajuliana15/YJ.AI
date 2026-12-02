@@ -1,0 +1,20 @@
+# Render otomatis membaca file ini saat deploy (New -> Blueprint).
+# Semua setting sudah diatur di sini — Anda hanya perlu mengisi YJ_API_KEY
+# saat pertama kali deploy (Render akan menampilkannya sebagai form).
+services:
+  - type: web
+    name: yj-ai
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: YJ_API_KEY
+        sync: false
+      - key: YJ_LIMIT_CHAT
+        value: "300"
+      - key: YJ_LIMIT_VIDEO
+        value: "20"
+      - key: YJ_LIMIT_IMAGE
+        value: "60"

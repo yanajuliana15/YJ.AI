@@ -1,0 +1,14 @@
+{
+  "name": "yj-ai-publish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YJ AI — aplikasi Chat AI + Generate Video/Gambar dengan API yang dikelola admin (klien tidak melihat kunci)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
